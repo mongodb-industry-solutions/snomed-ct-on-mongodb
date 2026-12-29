@@ -54,7 +54,7 @@ The canonical collection is optimized for concept inspection, hierarchy navigati
 
 ## Requirements
 
-- Node.js 20 or later
+- Node.js 20.19 or later (required by the MongoDB Node.js driver 7)
 - npm
 - MongoDB deployment with MongoDB Search enabled
 - A canonical SNOMED CT collection already loaded into MongoDB
